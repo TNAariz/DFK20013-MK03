@@ -66,3 +66,7 @@ body {
     color: blanchedalmond;
     padding: 6px;
 }
+
+tr:nth-child(even) {
+    background-color: rgb(86, 156, 153);
+}
